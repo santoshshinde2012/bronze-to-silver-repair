@@ -1,4 +1,4 @@
-"""Status rules. The faulty one is the bug the article repairs."""
+"""Status rules. The faulty one is the bug this project repairs."""
 
 from __future__ import annotations
 

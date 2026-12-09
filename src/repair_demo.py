@@ -11,7 +11,7 @@ from .scenario import CODE_ROOT, run
 
 
 def report(r: dict[str, Any]) -> list[str]:
-    """The lines the article quotes, in order."""
+    """The lines the demo prints, in order."""
     return [
         f"deltalake {r['deltalake']} on local disk; not a Databricks runtime",
         f"1. Bronze pinned at version {r['pinned_bronze_version']}. Silver with the bug: {r['silver_with_bug']}",
