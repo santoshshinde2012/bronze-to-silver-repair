@@ -7,7 +7,7 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class RepairRequest:
-    """What the article asks us to write down before touching a table."""
+    """What we write down before touching a table."""
 
     reason: str
     bronze_version: int

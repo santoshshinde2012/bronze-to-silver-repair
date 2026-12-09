@@ -1,4 +1,4 @@
-"""Companion code for the article "Can You Rebuild Silver Without Reloading the Source?"."""
+"""Scoped Silver repair from retained Bronze history, run on local Delta tables."""
 
 from __future__ import annotations
 

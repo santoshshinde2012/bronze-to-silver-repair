@@ -2,7 +2,7 @@
 
 **Repair incorrect Silver data from retained Bronze history, without reloading the source.**
 
-An executable Delta Lake example of a scoped data repair, its downstream Gold correction, and the checks needed to prove the result. Companion code for **Can You Rebuild Silver Without Reloading the Source?**
+An executable Delta Lake example of a scoped data repair, its downstream Gold correction, and the checks needed to prove the result.
 
 A faulty status rule turns cancelled orders into shipped orders. Deploying a fix leaves historical rows unchanged because the incremental job processes only new changes. This project demonstrates how to rebuild the affected rows from a pinned Bronze version, detect an incomplete repair scope, and reconcile Gold.
 

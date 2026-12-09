@@ -1,6 +1,6 @@
-"""The article's repair, step by step, on a lake. Returns every result the article quotes.
+"""The repair, step by step, on a lake. Returns every result the run reports.
 
-Steps follow the article: the rerun, the date-range repair, the full-rebuild check,
+Steps: the rerun, the date-range repair, the full-rebuild check,
 the key repair, the Gold repair, and the vacuum.
 """
 

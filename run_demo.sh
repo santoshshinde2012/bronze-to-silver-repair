@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Create a virtual environment, install pinned packages, run the tests, then print the article's results.
+# Create a virtual environment, install pinned packages, run the tests, then print the example's results.
 set -euo pipefail
 cd "$(dirname "$0")"
 if [[ ! -d .venv ]]; then

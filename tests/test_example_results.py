@@ -1,4 +1,4 @@
-"""Lock every result the article quotes from the local run."""
+"""Lock every result the local run reports."""
 
 from __future__ import annotations
 
